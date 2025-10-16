@@ -1,5 +1,8 @@
 FROM nginx:alpine
 
+# Installer wget pour le healthcheck
+RUN apk add --no-cache wget
+
 # Copier la configuration nginx
 COPY nginx.conf /etc/nginx/nginx.conf
 
